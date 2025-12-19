@@ -1,0 +1,31 @@
+{
+  "name": "deposit-detect-test-project",
+  "version": "1.0.0",
+  "description": "A basic TypeScript project",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "nodemon": "nodemon --watch src --exec \"tsc && node dist/index.js\"",
+    "dev": "tsc && node dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/body-parser": "^1.19.6",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.0.0",
+    "@types/socket.io": "^3.0.1",
+    "nodemon": "^3.1.11",
+    "typescript": "^5.7.0"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.1",
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "socket.io": "^4.8.1",
+    "web3-payment-notifier": "^1.0.1"
+  }
+}
